@@ -1,13 +1,13 @@
 # Navigatie
 
-## Project
+## Project📁
 [Coding standards](https://github.com/M4TThys123/Blok-Tech-Team/wiki/Coding-standards)<br />
 [Job stories](https://github.com/M4TThys123/Blok-Tech-Team/wiki/Job-Stories)
 
-## Features
+## Features🔧
 [Icebreaker](https://github.com/M4TThys123/Blok-Tech-Team/wiki/Icebreaker)<br />
 
-## Technologie
+## Technologie💡
 
-## Topics
+## Topics📚
 [Topics](https://github.com/M4TThys123/Blok-Tech-Team/wiki/Topics)<br />
