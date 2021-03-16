@@ -3,6 +3,12 @@ Wanneer je samen werkt in een team kan onder het tabje project een planning make
 
 ![projects](https://github.com/M4TThys123/Blok-Tech-Team/blob/main/imagesWiki/projects.png)
 
+## Issues toevoegen
+Elke keer wanneer er een nieuwe opdracht wordt gemaakt kan je dit toevoegen onder het kopje issues. Het handige aan het maken van een issue is dat je goed bij kan houden wat gedaan met de opdracht en commentaar kan geven en bekijken van teamgenoten. 
+
+## Projects
+Onder het kopje project kan je de gemaakte issues toevoegen zodat het duidelijk is voor teamgenoten of je aan het project werkt of nog moet beginnen. Projects is eigenlijk een gezamenlijke agenda met verschillenden taken.
+
 ## Assignees
 Hier kan je personen toevoegen die deze opdracht gaan verichten.
 
