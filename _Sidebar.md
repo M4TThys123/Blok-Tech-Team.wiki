@@ -8,6 +8,7 @@
 [Icebreaker](https://github.com/M4TThys123/Blok-Tech-Team/wiki/Icebreaker)<br />
 
 ## Technologie💡
+[Templating](https://github.com/M4TThys123/Blok-Tech-Team/wiki/Templating)
 
 ## Topics📚
 [Topics](https://github.com/M4TThys123/Blok-Tech-Team/wiki/Topics)<br />
