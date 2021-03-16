@@ -24,3 +24,6 @@ Hier kan je deadlines toevoegen voor het project.
 Onder het kopje project kan je de gemaakte issues toevoegen zodat het duidelijk is voor teamgenoten of je aan het project werkt of nog moet beginnen. Projects is eigenlijk een gezamenlijke agenda met verschillenden taken.
 
 ![projects](https://github.com/M4TThys123/Blok-Tech-Team/blob/main/imagesWiki/projects.png)
+
+## Bronnen
+Mastering Issues · GitHub Guides. (z.d.). features. Geraadpleegd op 16 maart 2021, van https://guides.github.com/features/issues/
