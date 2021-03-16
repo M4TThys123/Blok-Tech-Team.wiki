@@ -4,6 +4,8 @@ Coding standards zijn belangrijk om samen een mooi overzichtelijk project neer t
 * Als templating engine gebruiken we Handlebars.
 * Onnodige bestanden en code zijn weg uit de repo.
 * We springen in met 1 tab.
+* We schrijven commentaar en variabelen in het Nederlands.
+* We schrijven de mappen en files wel in het Engels.
 
 ## Javascript(JS)
 * Functies hebben hun eigen opening bracket op dezelfde lijn als de naam met 1 spatie ertussen.
