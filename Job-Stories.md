@@ -10,3 +10,4 @@ Mensen kunnen het erg moeilijk vinden om in het begin makkelijk met nieuwe mense
 ## Tim
 
 ## Marloes
+Wanneer ik naar iemand op zoek ben wil ik kunnen filteren zodat ik een passend iemand vind.
