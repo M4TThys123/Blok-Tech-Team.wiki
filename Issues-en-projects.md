@@ -1,5 +1,5 @@
 # Issues en projects
-Wanneer je samen werkt in een team kan onder het tabje project een planning maken waarbij je precies kan zien wie aan welke opdracht werkt.
+Wanneer je samen werkt in een team kan onder het tabje project een planning maken waarbij je precies kan zien wie aan welke opdracht werkt. Wanneer je een issue toevoegt kan je deze geplaatst worden in projects.
 
 ![projects](https://github.com/M4TThys123/Blok-Tech-Team/blob/main/imagesWiki/projects.png)
 
