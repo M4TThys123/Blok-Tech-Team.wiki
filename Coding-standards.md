@@ -9,6 +9,10 @@ Coding standards zijn belangrijk om samen een mooi overzichtelijk project neer t
 
 ## Javascript(JS)
 * Functies hebben hun eigen opening bracket op dezelfde lijn als de naam met 1 spatie ertussen.
+
+```
+function mijnFunctie {
+```
 * Namen van variabelen schrijven we met het eerste woord volledig in kleine letters, het tweede woord begint met een hoofdletter (bijvoorbeeld: kleineLetters).
 
 ## CSS
