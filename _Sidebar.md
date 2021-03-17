@@ -15,4 +15,4 @@
 [Topics](https://github.com/M4TThys123/Blok-Tech-Team/wiki/Topics)<br />
 
 ## Onderzoek
-[Issues-en-projects](https://github.com/M4TThys123/Blok-Tech-Team/wiki/Issues-en-projects)<br />
+[Issues en projects](https://github.com/M4TThys123/Blok-Tech-Team/wiki/Issues-en-projects)<br />
