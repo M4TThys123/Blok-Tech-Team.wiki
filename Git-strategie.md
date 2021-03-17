@@ -1,5 +1,3 @@
-# Git strategie
-
 Door het gebruik van een git strategie verloopt het samenwerken beter en kunnen er minder confilcten ontstaan.
 
 * Elk feature heeft zijn eigen branche 
