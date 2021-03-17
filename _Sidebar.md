@@ -3,7 +3,10 @@
 ## Project📁
 [Coding standards](https://github.com/M4TThys123/Blok-Tech-Team/wiki/Coding-standards)<br />
 [Job stories](https://github.com/M4TThys123/Blok-Tech-Team/wiki/Job-Stories)<br />
-[Git strategie](https://github.com/M4TThys123/Blok-Tech-Team/wiki/Git-strategie)
+[Git strategie](https://github.com/M4TThys123/Blok-Tech-Team/wiki/Git-strategie)<br />
+[Wireframe](https://github.com/M4TThys123/Blok-Tech-Team/wiki/Wireframe)<br />
+[Design](https://github.com/M4TThys123/Blok-Tech-Team/wiki/Design)<br />
+[Huisstijl](https://github.com/M4TThys123/Blok-Tech-Team/wiki/Huisstijl)
 
 ## Features🔧
 [Icebreaker](https://github.com/M4TThys123/Blok-Tech-Team/wiki/Icebreaker)<br />
