@@ -1,7 +1,7 @@
 # Issues en projects
 
 ## Issues toevoegen
-Elke keer wanneer er een nieuwe opdracht wordt gemaakt kan je dit toevoegen onder het kopje issues. Het handige aan het maken van een issue is dat je goed bij kan houden wat gedaan is met de opdracht en je commentaar kan geven en bekijken van teamgenoten. 
+Elke keer wanneer er een nieuwe opdracht wordt gemaakt kan je dit toevoegen onder het kopje issues. Het handige aan het maken van een issue is dat je goed bij kan houden wat gedaan is en met commentaar feedback geven aan je teamgenoten wat beter kan. 
 
 ![issues](https://github.com/M4TThys123/Blok-Tech-Team/blob/main/imagesWiki/issues.png)
 
@@ -21,7 +21,7 @@ Hier kan je deadlines toevoegen voor het project.
 ![milestones](https://github.com/M4TThys123/Blok-Tech-Team/blob/main/imagesWiki/milestones.png)
 
 ### Projects
-Onder het kopje project kan je de gemaakte issues toevoegen zodat het duidelijk is voor teamgenoten of je aan het project werkt of nog moet beginnen. Projects is eigenlijk een gezamenlijke agenda met verschillenden taken.
+Onder het kopje project kan je de gemaakte issues toevoegen zodat het duidelijk is voor teamgenoten of je aan het project werkt of nog moet beginnen. Projects is eigenlijk een gezamenlijke agenda met verschillenden taken om het overzichtelijke te maken wie wat doet.
 
 ![projects](https://github.com/M4TThys123/Blok-Tech-Team/blob/main/imagesWiki/projects.png)
 
