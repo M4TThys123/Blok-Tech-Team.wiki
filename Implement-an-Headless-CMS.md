@@ -15,3 +15,8 @@ inloggen met een account
 ▪ sanity start to run your studio
 
 http://localhost:3333
+
+deployed https://games.sanity.studio/desk
+
+## bronnen
+https://www.youtube.com/watch?v=32RP-sG1njE
