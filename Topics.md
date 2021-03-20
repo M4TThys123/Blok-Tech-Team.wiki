@@ -11,7 +11,7 @@ Marloes
 #14 - Use Mongoose to object model your database
 
 Matthijs
-#1 - Build and structure your node.js application (MVC Model)
+#3 - Minify assets that get send to the client
 
 
 ## Bronnen
