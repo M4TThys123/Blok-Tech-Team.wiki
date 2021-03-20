@@ -11,7 +11,7 @@ Marloes
 #14 - Use Mongoose to object model your database
 
 Matthijs
-#3 - Minify assets that get send to the client
+#5 - Pre-processors and Post Processors
 
 
 ## Bronnen
