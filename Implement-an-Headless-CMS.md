@@ -20,3 +20,5 @@ deployed https://games.sanity.studio/desk
 
 ## bronnen
 https://www.youtube.com/watch?v=32RP-sG1njE
+https://www.sanity.io/docs/presenting-images
+https://www.sanity.io/docs/query-cheat-sheet
