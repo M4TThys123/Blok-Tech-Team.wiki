@@ -1,9 +1,14 @@
 Door het gebruik van een git strategie verloopt het samenwerken beter en kunnen er minder confilcten ontstaan.
 
-* Elk feature heeft zijn eigen branche 
+* Elk feature heeft zijn eigen branch
+ 
+![branches](https://github.com/M4TThys123/Blok-Tech-Team/blob/main/imagesWiki/gitbranches.png)
 
 * Wanneer de feature helemaal af is word deze gemerged met de main branch. 
 
 * Code wordt door 2 personen gereviewd voordat deze met de main branch gemerged kan worden.
+![review](https://github.com/M4TThys123/Blok-Tech-Team/blob/main/imagesWiki/gitreview.png)
 
 * Voordat je je code pusht, pull je eerst de meest recente code.
+
+
