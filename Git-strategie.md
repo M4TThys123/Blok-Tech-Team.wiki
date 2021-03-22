@@ -11,4 +11,6 @@ Door het gebruik van een git strategie verloopt het samenwerken beter en kunnen 
 
 * Voordat je je code pusht, pull je eerst de meest recente code.
 
+Verander van branch
+`git switch <branchnaam>` 
 
