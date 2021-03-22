@@ -4,7 +4,7 @@
 ## Wat is een CMS
 Wanneer je content op een website wil aanpassen heb je 2 manieren code schijven of gebruik maken van een CMS (Content management system). Een CMS is een manier om makkelijk informatie aan te passen zonder dat je informatie nodig hebt van code. Een bekent CMS is Wordpress omdat dit voor komt in veel verschillenden website.
 
-![Wordpress](saasd)
+![Wordpress](https://github.com/M4TThys123/Blok-Tech-Team/blob/main/imagesWiki/Wordpress.png)
 
 
 ## Wat is een Headless CMS
@@ -13,19 +13,19 @@ Een headless CMS zit niet vast aan de website je kan deze bijvoorbeeld laten dra
 ## Sanity
 Ik heb gebruik gemaakt van sanity.io als headless CMS omdat deze goede documentatie heeft je een query makkelijk kan testen voor een beginner en het overzichtelijk is gemaakt voor gebruikers.
 
-![SanityHome](saasd)
+![SanityHome](https://github.com/M4TThys123/Blok-Tech-Team/blob/main/imagesWiki/sanityToevoegenGame.png)
 
 ### CMS inhoud aanpassen
 Sanity gebruik objects om data te tonen de CMS wanneer je bijvoorbeeld een een nieuw veld wil maken open je dit met ```{}``` en type je de ```name: 'name' ``` zodat je deze later kan opvragen met een query. Je kan verschillenden types toevoegen die informatie kan opslaan in het CMS zoals een string, slug of een image. wanneer je ```type: 'image'``` gebruikt maakt die een div waarin je een afbeelding in kan plaatsen en kan sturen naar de database.
 
-![Sanity javascript](saasd)
+![Sanity javascript](https://github.com/M4TThys123/Blok-Tech-Team/blob/main/imagesWiki/SanityCodeGames.png)
 
 ### Testen met vision
-Wanneer je gaat naar /vision kom je op een plek waar je een query kan maken en testen of dit werkt. ```*``` betekent dat je alles selecteert in de database wanneer je alleen de games wil zien type je ```*[_type == 'games']```. Meestal heb je niet alle data nodig op je website en pak je meestal alleen de belangerijksten informatie. In onze app had ik alleen de titel en de afbeelding url nodig en roep je dit op met:
+Wanneer je gaat naar /vision kom je op een plek waar je een query kan maken en testen of dit werkt. ```*``` betekent dat je alles selecteert in de database wanneer je alleen de games wil zien type je ```*[_type == 'games']```. Meestal heb je niet alle data nodig op je website en pak je meestal alleen de belangrijksten informatie. In onze app had ik alleen de titel en de afbeelding url nodig en roep je dit op met:
 
 ```*[_type == 'games']{name, 'posterUrl': poster.asset->url}```
 
-![SanityQuery](saasd)
+![vision](https://github.com/M4TThys123/Blok-Tech-Team/blob/main/imagesWiki/vision.png)
 
 ## Instaleren sanity
 Sanity in terminal installeren.
@@ -57,6 +57,7 @@ Je kan op de live CMS precies zien hoeveel data je gebruikt in een maand en als 
 
 ```sanity build public```
 
+![data gebruikt](https://github.com/M4TThys123/Blok-Tech-Team/blob/main/imagesWiki/dataGebruikt.png)
 
 
 ## bronnen
