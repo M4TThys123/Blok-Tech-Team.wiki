@@ -19,6 +19,8 @@
 ## Topics📚
 [Topics](https://github.com/M4TThys123/Blok-Tech-Team/wiki/Topics)<br />
 [Realtime data implementation](https://github.com/M4TThys123/Blok-Tech-Team/wiki/Real-time-data-implementation)
+[Headless CMS](https://github.com/M4TThys123/Blok-Tech-Team/wiki/Implement-an-Headless-CMS)<br />
+
 
 ## Onderzoek
 [Issues en projects](https://github.com/M4TThys123/Blok-Tech-Team/wiki/Issues-en-projects)<br />
