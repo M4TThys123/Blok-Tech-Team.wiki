@@ -6,7 +6,7 @@ Door het gebruik van een git strategie verloopt het samenwerken beter en kunnen 
 
 * Wanneer de feature helemaal af is word deze gemerged met de main branch. 
 
-* Code wordt door 2 personen gereviewd voordat deze met de main branch gemerged kan worden.
+* Code wordt eerst door 2 personen gereviewd voordat deze met de main branch gemerged kan worden.
 ![review](https://github.com/M4TThys123/Blok-Tech-Team/blob/main/imagesWiki/gitreview.png)
 
 * Voordat je je code pusht, pull je eerst de meest recente code.
