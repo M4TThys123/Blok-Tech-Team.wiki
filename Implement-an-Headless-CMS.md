@@ -2,7 +2,7 @@
 
 
 ## Wat is een CMS
-Wanneer je content op een website wil aanpassen heb je 2 manieren code schijven of gebruik maken van een CMS (Content management system). Een CMS is een manier om makkelijk informatie aan te passen op een website zonder kennis van code. Een bekent CMS is Wordpress omdat dit veel voor komt in verschillenden website.
+Wanneer je content op een website wil aanpassen heb je 2 manieren; zelf code schijven of gebruik maken van een CMS (Content management system). Een CMS is een manier om makkelijk informatie aan te passen op een website zonder kennis van code. Een bekent CMS is Wordpress omdat dit veel voor komt in verschillenden website.
 
 ![Wordpress](https://github.com/M4TThys123/Blok-Tech-Team/blob/main/imagesWiki/Wordpress.png)
 
