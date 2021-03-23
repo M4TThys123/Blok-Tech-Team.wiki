@@ -2,7 +2,7 @@
 
 
 ## Wat is een CMS
-Wanneer je content op een website wil aanpassen heb je 2 manieren code schijven of gebruik maken van een CMS (Content management system). Een CMS is een manier om makkelijk informatie aan te passen zonder dat je informatie nodig hebt van code. Een bekent CMS is Wordpress omdat dit voor komt in veel verschillenden website.
+Wanneer je content op een website wil aanpassen heb je 2 manieren code schijven of gebruik maken van een CMS (Content management system). Een CMS is een manier om makkelijk informatie aan te passen op een website zonder kennis van code. Een bekent CMS is Wordpress omdat dit veel voor komt in verschillenden website.
 
 ![Wordpress](https://github.com/M4TThys123/Blok-Tech-Team/blob/main/imagesWiki/Wordpress.png)
 
@@ -16,7 +16,7 @@ Ik heb gebruik gemaakt van sanity.io als headless CMS omdat deze goede documenta
 ![SanityHome](https://github.com/M4TThys123/Blok-Tech-Team/blob/main/imagesWiki/sanityToevoegenGame.png)
 
 ### CMS inhoud aanpassen
-Sanity gebruik objects om data te tonen de CMS wanneer je bijvoorbeeld een een nieuw veld wil maken open je dit met ```{}``` en type je de ```name: 'name' ``` zodat je deze later kan opvragen met een query. Je kan verschillenden types toevoegen die informatie kan opslaan in het CMS zoals een string, slug of een image. wanneer je ```type: 'image'``` gebruikt maakt die een div waarin je een afbeelding in kan plaatsen en kan sturen naar de database.
+Sanity gebruik objects om data te tonen de CMS wanneer je bijvoorbeeld een een nieuw veld wil maken open je dit met ```{}``` en type je de ```name: 'name' ``` zodat je deze later kan opvragen met een query. Je kan verschillenden types toevoegen die informatie opslaan in het CMS zoals een string, slug of een image. wanneer je ```type: 'image'``` gebruikt maakt die een div waarin je een afbeelding in kan plaatsen en kan sturen naar de database.
 
 ![Sanity javascript](https://github.com/M4TThys123/Blok-Tech-Team/blob/main/imagesWiki/SanityCodeGames.png)
 
