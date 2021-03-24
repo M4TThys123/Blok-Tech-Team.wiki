@@ -14,3 +14,9 @@ Door het gebruik van een git strategie verloopt het samenwerken beter en kunnen 
 Verander van branch
 `git switch <branchnaam>` 
 
+De main naar je eigen branch pullen
+`git pull origin main`
+
+Code naar je branch pushen 
+`git push <remote> <branch>`
+
