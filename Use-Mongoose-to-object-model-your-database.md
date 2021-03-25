@@ -11,3 +11,10 @@ In het model bestand definieer je de velden die in je in de database collectie s
 
 ![](https://github.com/M4TThys123/Blok-Tech-Team/blob/main/imagesWiki/profielmodel.png)
 
+De models roep je aan in de index.js pagina 
+
+![](https://github.com/M4TThys123/Blok-Tech-Team/blob/main/imagesWiki/modelsindex.png)
+
+Waar je normaal de collectie ophaalde in je code verwijs je nu naar de model
+
+![](https://github.com/M4TThys123/Blok-Tech-Team/blob/main/imagesWiki/modelaanroepen.png)
