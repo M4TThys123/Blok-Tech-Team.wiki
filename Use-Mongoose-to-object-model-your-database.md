@@ -15,6 +15,6 @@ De models roep je aan in de index.js pagina
 
 ![](https://github.com/M4TThys123/Blok-Tech-Team/blob/main/imagesWiki/modelsindex.png)
 
-Waar je normaal de collectie ophaalde in je code verwijs je nu naar de model
+Waar je normaal de collectie ophaalde in je code verwijs je nu naar je model
 
 ![](https://github.com/M4TThys123/Blok-Tech-Team/blob/main/imagesWiki/modelaanroepen.png)
