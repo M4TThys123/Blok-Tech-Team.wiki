@@ -76,5 +76,6 @@ socket.on('chat', function(data){
 ```
 
 **Design**
+
 ![chat zonder bericht](https://github.com/M4TThys123/Blok-Tech-Team/blob/main/imagesWiki/chat1.PNG)
 ![chat met bericht](https://github.com/M4TThys123/Blok-Tech-Team/blob/main/imagesWiki/chat2.PNG)
