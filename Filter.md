@@ -9,6 +9,6 @@ Op de filter pagina kan je je voorkeur opgeven voor geslacht, leeftijd en platfo
 
 ## Match pagina
 Na het opslaan van je voor keur krijg je op de match pagina de profielen te zien die passen bij het opgegeven filter.
-![](https://github.com/M4TThys123/Blok-Tech-Team/blob/main/imagesWiki/matchpagina.png)
+![](https://github.com/M4TThys123/Blok-Tech-Team/blob/main/imagesWiki/matchpagina2.png)
 
 Door: Marloes
