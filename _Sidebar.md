@@ -11,6 +11,7 @@
 ## Features🔧
 [Icebreaker](https://github.com/M4TThys123/Blok-Tech-Team/wiki/Icebreaker)<br />
 [Filter](https://github.com/M4TThys123/Blok-Tech-Team/wiki/Filter)<br />
+[Profiel](https://github.com/M4TThys123/Blok-Tech-Team/wiki/Profiel-aanpassen-(tim))<br />
 
 ## Technologie💡
 [Templating](https://github.com/M4TThys123/Blok-Tech-Team/wiki/Templating)<br />
