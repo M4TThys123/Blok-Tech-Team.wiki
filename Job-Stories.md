@@ -8,6 +8,7 @@ Mensen kunnen het erg moeilijk vinden om in het begin makkelijk met nieuwe mense
 ## Matthijs
 
 ## Tim
+Wanneer ik een account heb gemaakt wil ik mijn persoonlijke gegevens kunnen aanpassen en mijn favorieten games kunnen toevoegen en verwijderen zodat ik mijn profiel aanpast is met de games die ik op dat moment leuk vindt.
 
 ## Marloes
 Wanneer ik naar iemand op zoek ben wil ik kunnen filteren zodat ik een passend iemand vind.
