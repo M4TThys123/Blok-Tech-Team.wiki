@@ -14,13 +14,9 @@ Daarnaast kan een admin ook een vraag toevoegen aan de lijst. Dit gebeurt op een
 
 In de tweede versie van mijn feature heb ik de grootste aanpassing doorgevoerd die ik na de eerste versie had. Voor mij was dit de gebruikers de optie voor deze vraag te geven in plaats van deze te verplichten. Dit geeft de gebruikers meer vrijheid om eerst het chatten zelf te proberen voordat ze naar de icebreakervraag overgaan.
 
-**Versie 1**
+**Versie 1**                       **Versie 2**
 
-![icebreaker v1](https://github.com/M4TThys123/Blok-Tech-Team/blob/main/imagesWiki/icebreakerv1.PNG)
-
-**Versie 2**
-
-![icebreaker v2](https://github.com/M4TThys123/Blok-Tech-Team/blob/main/imagesWiki/chat1.PNG)
+![icebreaker v1](https://github.com/M4TThys123/Blok-Tech-Team/blob/main/imagesWiki/icebreakerv1.PNG)![icebreaker v2](https://github.com/M4TThys123/Blok-Tech-Team/blob/main/imagesWiki/chat1.PNG)
 
 ## Fruitz
 Een app die ook gebruik maakt van deze feature is Fruitz. Fruitz is een dating app die gebruik maakt van 4 soorten fruit waarmee een gebruiker zich kan identificeren. Daarnaast, als er een match is, wordt er gebruik gemaakt van een set aan vragen waar antwoord op gegeven kan worden. In vergelijking lijken mijn feature en Fruitz hetzelfde. Het enige dat mijn feature met die van Fruitz scheidt is de set vragen aangezien mijn feature meer voor vriendschap is en die van Fruitz voor veel meer zoals dates.
