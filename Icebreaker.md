@@ -14,7 +14,7 @@ Daarnaast kan een admin ook een vraag toevoegen aan de lijst. Dit gebeurt op een
 
 In de tweede versie van mijn feature heb ik de grootste aanpassing doorgevoerd die ik na de eerste versie had. Voor mij was dit de gebruikers de optie voor deze vraag te geven in plaats van deze te verplichten. Dit geeft de gebruikers meer vrijheid om eerst het chatten zelf te proberen voordat ze naar de icebreakervraag overgaan.
 
-**Versie 1**                       **Versie 2**
+**Verschil tussen versie 1 (links) en versie 2 (rechts)*
 
 ![icebreaker v1](https://github.com/M4TThys123/Blok-Tech-Team/blob/main/imagesWiki/icebreakerv1.PNG)![icebreaker v2](https://github.com/M4TThys123/Blok-Tech-Team/blob/main/imagesWiki/chat1.PNG)
 
