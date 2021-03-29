@@ -62,12 +62,12 @@ Je kan op de live CMS precies zien hoeveel data je gebruikt in een maand en als 
 ## Keuze sanity
 Ik heb een aantal headless CMS systemen bekeken en wat Sanity beter maakt dan de rest is dat je het heel makkelijk kan toevoegen in een project. Ook vind ik het gebruik van json om informatie te tonen handig omdat we tijdens de lessen ook json files moesten gebruiken was het leren van sanity makkelijker.
 
-Een CMS die ik ook goed vond was Directus waarbij je in plaats van in de code de CMS pagina kan aanpassen je het in het CMS zelf kan doen. Ik heb Directus niet gekozen omdat ik nog nieuw ben met het gebruiken van een headless CMS en hierbij had je heel veel functies om aan te passen waarbij Sanity heel minimalistisch is waardoor ik de basis beter kan begrijpen.
+Een CMS die ik ook goed vond was Directus waarbij je in plaats van in de code de CMS pagina kan aanpassen je het in het CMS zelf kan doen. Ik heb Directus niet gekozen omdat ik nog nieuw ben met het gebruiken van een headless CMS en hierbij had je heel veel functies om aan te passen en bij Sanity het heel minimalistisch is waardoor ik de basis beter kan begrijpen.
 
 ![image](https://user-images.githubusercontent.com/29665951/112747822-19878b80-8fb8-11eb-94b4-3d05e90794f0.png)
 
 ## Toegevoegde waarden
-Ik denk dat mijn topic een goede toegevoegde waarde geeft binnen het project omdat wanneer je bijvoorbeeld elke week een nieuwe film wil toevoegen je dit niet elke keer handmatig wil toevoegen in de database. Door het gebruik van het CMS wordt het product meer gebruiksvriendelijker voor de klant.
+Ik denk dat mijn topic een goede toegevoegde waarde geeft binnen het project omdat wanneer je bijvoorbeeld elke week een nieuwe film wil toevoegen je dit niet elke keer handmatig wil toevoegen in de database. Door het gebruik van het CMS wordt het product meer gebruiksvriendelijker voor de klant. De volgenden keer dat  ik een headless CMS moet kiezen ga ik waarschijnlijk zoeken naar een meer uitgebreid CMS zoals Directus.
 
 ## bronnen
 Traversy Media. (2020, December 7). Sanity.io Crash Course | Headless CMS. YouTube. https://www.youtube.com/watch?v=32RP-sG1njE
@@ -79,3 +79,5 @@ Query Cheat Sheet - GROQ. (n.d.). Sanity.Io. Retrieved March 28, 2021, from http
 sanity.json. (n.d.). Sanity.Io. Retrieved March 28, 2021, from https://www.sanity.io/docs/sanity-json
 
 Quickstart Guide. (n.d.). Directus Docs. Retrieved March 28, 2021, from https://docs.directus.io/getting-started/quickstart/
+
+Gemaakt door: Tim
